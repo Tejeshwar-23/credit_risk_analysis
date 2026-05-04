@@ -1,0 +1,28 @@
+# Root .gitignore for Credit Risk Analysis project
+
+# Dependencies
+node_modules/
+backend/__pycache__/
+backend/.venv/
+venv/
+.env
+
+# Build outputs
+frontend/dist/
+frontend/dist-ssr/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large files (optional, but keeping for now as they are small enough)
+# credit_risk_dataset.csv
+# credit_risk_model.pkl
+
+# Temporary files
+~$report.doc
+*.log
